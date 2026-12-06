@@ -1,11 +1,7 @@
 {
-"name": "my-project",
-"version": "1.0.0",
-"description": "আমার প্রজেক্ট",
-"main": "index.js",
-"scripts": {
-"start": "node index.js",
-"build": "node index.js"
-},
-"dependencies": {}
+  "name": "merazul248-ai",
+  "version": "1.0.0",
+  "scripts": {},
+  "dependencies": {}
 }
+
